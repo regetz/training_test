@@ -5,3 +5,4 @@ Reproducibles test repo 2026
 
 - practice git
 - have fun!
+- eat lunch, yum
